@@ -1,0 +1,40 @@
+:root {
+  --maincolor: #25a2f4;
+  --hovercolor: #0e72f5;
+  --shadow: #0a5b9195;
+  --mainfont: "Cairo", sans-serif;
+}
+
+body,
+* {
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+.first {
+  text-align: center;
+}
+
+.first h1 {
+  color: var(--maincolor);
+  margin: 5rem;
+}
+.second {
+  border: 2px solid black;
+}
+.second p {
+  display: inline-block;
+  width: 50%;
+  font-size: 1.5rem;
+  font-family: var(--mainfont);
+  color: var(--maincolor);
+}
+.dis select {
+  width: 15rem;
+}
+label {
+  margin-right: 1rem;
+}
+h6{
+    color: red;
+}
